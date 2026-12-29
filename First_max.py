@@ -5,10 +5,9 @@ def find_max(nums):
         if x > max_number:
             max_number = x
 
-    return max_number
+    return max_number if nums else []
 
 
+print(find_max([]))
+print(find_max([0, -3]))
 print(find_max([4, 9, 2, 7]))
-print(find_max([9, 4, 7]))
-print(find_max([-4, -9, -2]))
-print(find_max([5, 5]))
