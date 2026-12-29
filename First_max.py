@@ -5,7 +5,7 @@ def find_max(nums):
         if x > max_number:
             max_number = x
 
-    return max_number if nums else []
+    return max_number if nums else  None
 
 
 print(find_max([]))
