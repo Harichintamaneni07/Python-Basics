@@ -8,7 +8,7 @@ Give it a list and it returns the average, skipping anything that isn't a number
 Example: `find_average([3, "hello", 5])` returns `4.0`
 
 ### Move_zeros.py
-Give it a list of numbers and it returns a new list with the numbers in their original order and all the zeros at the end.
+Give it a list of numbers and it returns a new list with the non-zero numbers in their original order and all the zeros at the end.
 
 Example: `move_zeros([1,0,2,1,0,1])` returns `[1,2,1,1,0,0]`
 
