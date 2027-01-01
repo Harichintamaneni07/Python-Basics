@@ -1,5 +1,11 @@
 # Python-Basics
 
+Small Python programs that practise lists, sets and dictionaries. I'm building them to learn Python foundations as part of my goal of becoming an AI engineer.
+
+## How to run
+1. Open any file and copy the code.
+2. Paste it into Google Colab and press the run button.
+
 ## Programs
 
 ### find_average.py
