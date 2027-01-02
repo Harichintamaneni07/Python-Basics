@@ -19,6 +19,11 @@ Give it a list of numbers and it returns a new list with the non-zero numbers in
 Example: `move_zeros([1,0,2,1,0,1])` returns `[1,2,1,1,0,0]`
 
 ### two_sum.py
+
 Give it a list of numbers and a target, and it returns the indexes of the first two numbers that add up to the target. If no pair works, it returns None.
 
 Example: `two_sum([4, 9, 2, 7], 11)` returns `[0,3]`
+
+### Top_Three.py
+Give it  a list it pick the top three numbers from the list and returns it.
+
